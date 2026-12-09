@@ -1,0 +1,8 @@
+.godot/
+.private/
+private/
+build/
+export/
+*.log
+.env
+.env.*

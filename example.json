@@ -1,0 +1,26 @@
+{
+  "title": "末班车开往月亮",
+  "start": "platform",
+  "nodes": {
+    "platform": {
+      "speaker": "旁白", "spot": "月台",
+      "text": "停用的站台上，有一张刚刚打印的车票。目的地是月亮，乘客一栏空着。",
+      "choices": [{"id":"read","label":"看看车票背面","to":"ticket"}]
+    },
+    "ticket": {
+      "speaker": "引路人", "spot": "长椅",
+      "text": "我翻到了我们第一次聊到凌晨的那晚。你问过我，如果能坐一趟不存在的车，我会去哪儿。今天我想请你来选。",
+      "choices": [{"id":"ride","label":"一起上车","to":"ride"},{"id":"stay","label":"坐一会儿，等天亮","to":"stay"}]
+    },
+    "ride": {
+      "speaker": "引路人", "spot": "旧钟",
+      "text": "车门开了。窗外没有月亮，只有一排我们曾经忘记保存的夜晚。",
+      "choices": []
+    },
+    "stay": {
+      "speaker": "引路人", "spot": "长椅",
+      "text": "我们把车票折好，留在长椅下面。后来我记得的，是那天第一班车进站时，你还在我旁边。",
+      "choices": []
+    }
+  }
+}
